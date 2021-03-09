@@ -8,4 +8,4 @@ CLI Tool Issue Pages
 * [docker-compose]()
 * [git]()
 * [kubectl]()
-* ls]()
+* [ls]()
