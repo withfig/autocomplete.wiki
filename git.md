@@ -6,6 +6,7 @@
 
 * push
    * --amend
+* pull
 
 Other Issues
 
