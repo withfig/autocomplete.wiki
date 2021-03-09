@@ -1,29 +1,11 @@
-Click *edit* in the top right to propose changes 😄 
+# Suggest Additions / Changes to Fig's Completion Specs
 
-This wiki contains all the issues related to proposed and existing Fig completion specs. 
+1. Select the relevant completion spec below (or create a new page if it doesn't exist)
+2. Click *edit* in the top right 
+3. Propose your changes and save
 
-Each completion spec has its own page with the following sub-headings:
-
-#### Missing Generators
-Generators let you run shell commands on the user's device to generate suggestions for arguments. These are generators that could be useful for multiple option or arg suggestions See [generator docs](https://withfig.com/docs/autocomplete/generators)
-
-> e.g.
-> - [ ] Tree-ish: All branches, commits, and tags (link)
-
-
-#### Incomplete or Missing Subcommands, Options, and Args
-> e.g.  
-> * push
->     * [remote] [branch] args should be optional 
-> * commit
->     * missing `--amend` option
-
-
-#### Other
-Any other suggestions that you don't think fit above
-
-
-Ideally we keep things in alphabetical order and structure things by subcommand where relevant
+## Contribution Guidelines
+Each page follows this [template](https://github.com/withfig/autocomplete/wiki/_template). Ideally nest your suggestions in subcommands. Please do your best to follow this (it helps us and all of our contributors a lot 😄)
 
 ## Completion Specs
 * [aws]()
