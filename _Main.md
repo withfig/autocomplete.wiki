@@ -6,6 +6,6 @@ CLI Tool Issue Pages
 * [cd]()
 * [docker]()
 * [docker-compose]()
-* [git]()
+* [git](https://github.com/withfig/autocomplete/wiki/git)
 * [kubectl]()
 * [ls]()
