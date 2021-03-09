@@ -1,5 +1,5 @@
-aws
-docker
-docker-compose
-git
+aws  
+docker  
+docker-compose  
+git  
 
