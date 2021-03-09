@@ -4,9 +4,8 @@
 
 ### Incomplete or Missing Subcommands, Options, and Args
 
-push
-
---amend
+* push
+   * --amend
 
 Other Issues
 
