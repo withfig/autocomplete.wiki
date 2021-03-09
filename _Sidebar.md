@@ -1,5 +1,3 @@
-aws  
-docker  
-docker-compose  
-git  
-
+**Menu**
+* View All CLIs
+* Contribution Guidelines
