@@ -7,6 +7,8 @@
 * push
    * --amend
 * pull
+* commit
+    * -m
 
 Other Issues
 
