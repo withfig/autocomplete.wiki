@@ -1,6 +1,6 @@
 ### Missing Generators
 
-[ ] Tree-ish: All branches, commits, and tags (link)
+- [ ] Tree-ish: All branches, commits, and tags (link)
 
 ### Incomplete or Missing Subcommands, Options, and Args
 
