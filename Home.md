@@ -16,6 +16,7 @@
 
 ### Completion Specs
 * [aws]()
+* [cat](https://github.com/withfig/autocomplete/wiki/cat)
 * [cd]()
 * [docker]()
 * [docker-compose]()
