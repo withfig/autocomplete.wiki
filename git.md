@@ -4,7 +4,7 @@
 
 ## Subcommands
 - [ ] commit
-    - [x] `-m` option needs insertValue of `-m '{cursor}`
+    - [x] `-m` option needs insertValue of `-m '{cursor}'`
     - [ ] `-am` should be split into two options `-a` and `-m`
 
 ## Options
