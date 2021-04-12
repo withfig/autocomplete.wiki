@@ -1,25 +1,31 @@
-### Suggest Changes to Fig's Completion Specs
+# CLI tools we want done before launch!!
 
-1. Select the relevant completion spec below (or create a new page if it doesn't exist)
-2. Click *edit* in the top right 
-3. Propose your changes and save
+[How this wiki works](https://github.com/withfig/autocomplete/wiki/how-this-works)
 
-### How to Create an Issue
+### Specs we want done well before launching
 
-* Find the relevant CLI tool in the list below, go to it's page, and add your issue under the relevant sub-heading. 
-    * Learn what each heading means [here](https://github.com/withfig/autocomplete/wiki/_contribute)
-* If the completion spec doesn't have a page, create one using this [template](https://github.com/withfig/autocomplete/wiki/_template) and add it to the list below
-* Any questions, please email [hello@withfig.com](mailto:hello@withfig.com)
+- [docker](#docker)
+- [docker-compose](#docker-compose)
+- [kubernetes](#kubernetes)
+- [doctl](#doctl) (Digital Ocean)
+- [heroku](#heroku)
+- [firebase](#firebase)
 
+*Python*
+- [python](#python)
+- [conda](#conda)
+- [pyenv](#pyenv)
+- [pip](#pip)
+- [pipenv](#pipenv)
+- [jupyter](#jupyter)
 
+*Javascript*
+- [npm](#npm)
+- [yarn](#yarn)
+- [node](#node)
 
-
-### Completion Specs
-* [aws]()
-* [cat](https://github.com/withfig/autocomplete/wiki/cat)
-* [cd]()
-* [docker]()
-* [docker-compose]()
-* [git](https://github.com/withfig/autocomplete/wiki/git)
-* [kubectl]()
-* [ls]()
+Have their own page
+- [git](https://github.com/withfig/autocomplete/wiki/git)
+- [aws](https://github.com/withfig/autocomplete/wiki/aws)
+- [gcloud](https://github.com/withfig/autocomplete/wiki/gcloud)
+- [az](https://github.com/withfig/autocomplete/wiki/az) (Azure)
