@@ -6,7 +6,7 @@
 
 - [docker](#docker)
 - [docker-compose](#docker-compose)
-- [kubernetes](#kubernetes)
+- [kubernetes](#kubectl)
 - [doctl](#doctl) (Digital Ocean)
 - [heroku](#heroku)
 - [firebase](#firebase)
@@ -25,7 +25,12 @@
 - [npx](#npx)
 - [yarn](#yarn)
 - [node](#node)
+- [tsc](#tsc)
+- [ts-node](#ts-node-script)
+- [ts-node-script](#ts-node-script)
 
+**Other Communities**
+- We ultimately want to work with every tool. 
 
 
 **Have their own page**
@@ -37,9 +42,14 @@
 ***
 
 # docker
-Top 60 commands
+Let's go through each item in the list below and make sure we have good completions for them. When done, add the ✅ 
+This list is generously provided to us by the Docker team.
 
-| ps                |
+<details>
+<summary>Click to view top 60 subcommands</summary>
+
+
+| most used         |
 | ----------------- |
 | run               |
 | build             |
@@ -102,60 +112,82 @@ Top 60 commands
 | compose version   |
 | compose rm        |
 
-
+</details>
 
 
 # docker-compose
-Issues coming soon...
+@DannyAziz taking lead on this too. I believe the most popular stuff is done. Similar to kubectl, if there is a workflow you have that is missing suggestions, please feel free to build it and submit a PR!!
+
+* One task could be integrating docker-compose into the `docker compose` (the latter is the docker CLI with a compose subcommand). You can use the `loadSpec` prop of a subcommand object to do this.
 
 
-# kubernetes
-Issues coming soon...
+# kubectl
+* @DannyAziz doing most of the work here. I (Brendan) don't know kubectl super well. Very reliant on people who know the most common workflows and are able to build Fig to solve their own needs first (as chances are these are the needs of others)!
+
+
 
 
 # doctl
-Issues coming soon...
+* @Matt currently seeing if he can scrape the docs to build the skeleton. I believe it is built on oclif!
 
 
 # heroku
-Issues coming soon...
+* You will probably be making use of [script as a function](https://withfig.com/docs/autocomplete/reference/generators) for anything where you want to provide suggestions relevant to the context of the user
+* Look up the getting started guides. The ones that are recommended likely have the most commonly used commands in them. Providing a good experience for these commands is a good goal.
 
 
 # firebase
-Issues coming soon...
+* similar instructions as the ones for heroku above
+https://firebase.google.com/docs/cli#deployment
+* this is a monster spec. The skeleton is mostly done (I believe there is a PR waiting to be reviewed)
+* You may have to set up a firebase account yourself and have a play around
+* Look up the most common workflows for this and focus on doing them really really well.
 
+* You will likely have to take advantage of [script as a function](https://withfig.com/docs/autocomplete/reference/generators) a lot here. e.g. if the user wants to add something to an existing project, they will probably have an option with an arg that refers to that project, then they will want contextually relevant suggestions for that specific project
+
+* Perhaps start with cloud storage, hosting, authentication ([link](https://firebase.google.com/products-build)) and make those workflows good? 
 
 
 
 # python
-Issues coming soon...
+* This is mostly done but check we have done the most common workflows
+* the `-m <module>` is currently not supported by Fig's completion spec. Just disregard it for the moment and I (brendan) will fix up the spec standard so we cater to it!
 
 
 # conda
-Issues coming soon...
+* Get the skeleton working
+* Look up the most common workflows for this and make sure they work and offer good suggestions!
+* This is a package manager, so find some http endpoint (or local cli command) we can run to search over the packages
+  * the `npm install` generator is a great starting point for this 
 
 
 # pyenv
-Issues coming soon...
+* Get the skeleton working
+* Look up the most common workflows for this and make sure they work and offer good suggestions!
 
 
 # pip
-Issues coming soon...
+* Get the skeleton working
+* Look up the most common workflows for this and make sure they work and offer good suggestions!
+* This is a package manager, so find some http endpoint (or local cli command) we can run to search over the packages
+  * the `npm install` generator is a great starting point for this 
 
 
 # pipenv
-Issues coming soon...
+* Get the skeleton working
+* Look up the most common workflows for this and make sure they work and offer good suggestions!
 
 
 # jupyter
-Issues coming soon...
+* Just get the core workflows here. Jupyter notebook and if there are any other options or subcommands, list them
+* Notebook should have the highest priority!
 
 
 
 
 # NPM
 ## Missing Generators
-- [ ] 
+* `npm install` is pretty much done. I (brendan) deliberately commented out the generator while i fixed something with our debounce function. I will uncomment when this is fixed and pushed!
 
 ## Subcommands
 - [ ] run
@@ -180,21 +212,36 @@ Read more about npx here: https://medium.com/@maybekatz/introducing-npx-an-npm-p
 
 
 # yarn
-
-Issues coming soon...
+The spec and generators should be pretty similar to `npm`! It's the same package manager
+Here is a nice little comparison between yarn and npm: https://classic.yarnpkg.com/en/docs/migrating-from-npm/
 
 
 # node
-Issues coming soon...
+* Goal: get the most common workflows here. Make the user experience really really good for these. 
+* scrape this: https://nodejs.org/api/cli.html
 
 
+# tsc
+- [ ] Scrape https://www.typescriptlang.org/docs/handbook/compiler-options.html and build skeleton!
 
+# ts-node
+
+### tsc-node-script
+Same as `ts-node --script`, unfortunately, you'll just have create a new spec called `ts-node-script.js` and copy and paste most of the ts-node one :/
+
+
+### ts-node-transpile-only
+Same as `ts-node --transpile-only`, unfortunately, you'll just have to create a new spec called ts-node-transpile-only.js
+
+Brendan TODO: Manually override these special CLIs so they just conform to the ts-node spec and we don't need to create extra specs 👍 
 
 
 # curl
 
+General principle here: I am a developer, I want to make a really really quick http request with url, how can we make this as easy as possible for you? ideally we have all the common defaults and you just select the options you need!
+
 - [ ] just the basics done really well
-  - [ ] add headers
-  - [ ] add body (as text, json, javascript etc)
-  - [ ] chose request type (post, get etc)
-  - [ ] 
+  - [ ] add headers (with some predefined suggestions like HOST, User-Agent, Accept, Accept-Encoding, -> big list here (https://www.whitehatsec.com/blog/list-of-http-response-headers/) and big list here https://en.wikipedia.org/wiki/List_of_HTTP_header_fields
+    - [ ] Special header suggestions for `Content-Type`: application/json, application/javascript, text/plain, multipart/form-data, 
+  - [ ] add body (not 100% sure what this is off the top of my head)
+  - [ ] choose request type (post, get, update, put etc)
