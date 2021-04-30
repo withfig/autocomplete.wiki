@@ -224,6 +224,11 @@ Here is a nice little comparison between yarn and npm: https://classic.yarnpkg.c
 # tsc
 - [ ] Scrape https://www.typescriptlang.org/docs/handbook/compiler-options.html and build skeleton!
 
+* Generate the spec automatically from the json representation: https://github.com/SchemaStore/schemastore/blob/master/src/schemas/json/tsconfig.json
+* These are the most commonly used commands - make sure they are right!!! - https://github.com/orta/tsc-cli-example/runs/2403868072?check_suite_focus=true#step:4:12
+* Thank you to https://twitter.com/orta for the help 😊 
+
+
 # ts-node
 
 ### tsc-node-script
