@@ -1,3 +1,5 @@
+[![Stand With Ukraine](https://raw.githubusercontent.com/vshymanskyy/StandWithUkraine/main/banner2-direct.svg)](https://standwithukraine.pp.ua)
+
 # CLI tools we want done before launch!!
 
 [How this wiki works](https://github.com/withfig/autocomplete/wiki/how-this-works)
